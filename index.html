@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="description" content="Privacy Policy for Viaduct, an Android app that routes your phone's traffic through proxy servers you provide." />
+  <title>Privacy Policy — Viaduct</title>
+  <style>
+    :root {
+      --bg: #090E1A;
+      --card: #131B2E;
+      --text: #E5E7EB;
+      --muted: #9CA3AF;
+      --accent: #22D3EE;
+      --border: #1F2937;
+      --note: #0E2A33;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F8FAFC;
+        --card: #FFFFFF;
+        --text: #0F172A;
+        --muted: #475569;
+        --accent: #0369A1;
+        --border: #E2E8F0;
+        --note: #E8F4FA;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; font-size: 1.15rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    .note { background: var(--note); border-radius: 12px; padding: 14px 16px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Viaduct</h1>
+    <p class="meta">
+      Effective date: December 13, 2026<br />
+      Last updated: December 13, 2026<br />
+      Publisher: Qiniso Magubane (“we”, “us”), South Africa<br />
+      Contact: <a href="mailto:viaductvpn.support@gmail.com">viaductvpn.support@gmail.com</a>
+    </p>
+
+    <h2>The short version</h2>
+    <p class="note">
+      Viaduct routes your phone’s internet traffic through proxy servers <strong>that you provide</strong>.
+      We don’t run servers, we don’t receive your traffic, and the app has no ads, analytics, or account.
+      Everything the app stores stays on your device.
+    </p>
+
+    <h2>What stays on your device</h2>
+    <ul>
+      <li><strong>Proxy details you save</strong> (host, port, username, password, optional name, and the result of your last test). Stored only on your device, encrypted with a key held in the Android Keystore, and excluded from cloud backup and device transfer.</li>
+      <li><strong>App settings</strong>, such as which proxy is selected, your Dark Mode preference, and whether you accepted the in-app VPN disclosure.</li>
+    </ul>
+
+    <h2>What the app sends, and to whom</h2>
+    <ul>
+      <li><strong>To the proxy you choose:</strong> the traffic from your apps and, when you connect or test, your proxy username and password. That server is operated by a third party you selected, and its own privacy policy and terms apply to what it does with your traffic. SOCKS5 and HTTP proxies don’t encrypt the connection between your phone and the proxy; Shadowsocks does. We have no control over, or access to, your proxy.</li>
+      <li><strong>IP-lookup services:</strong> when you tap Test (or after connecting), the app asks <code>ipwho.is</code> (and, if that fails, <code>api.ipify.org</code>) for the IP address they see. That request is sent <em>through your proxy</em> over HTTPS, so those services see your proxy’s IP address, not your device’s. No account or personal identifiers are included. Their own privacy policies apply to what they receive.</li>
+    </ul>
+
+    <h2>If you contact us</h2>
+    <p>
+      If you email us or message us on Telegram, we receive your message and the contact details attached to it
+      (for example your email address or Telegram username). We use them only to reply and to improve the app,
+      and we don’t share them. Telegram’s own privacy policy applies to messages sent there. You can ask us to
+      delete our copy of a conversation at any time.
+    </p>
+
+    <h2>Diagnostics from Google Play</h2>
+    <p>
+      If you chose to share usage and diagnostics data with Google, Google may provide us with aggregated crash and
+      performance reports through the Google Play Console. These reports don’t tell us who you are. The app itself
+      contains no crash-reporting or analytics code.
+    </p>
+
+    <h2>What we do not do</h2>
+    <p>
+      We do not collect, log, sell, or share your traffic, browsing history, DNS queries, IP address, or proxy details.
+      We do not use advertising or analytics SDKs. We do not collect your location, contacts, or device identifiers.
+    </p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>VPN service (BIND_VPN_SERVICE):</strong> to route device traffic to your proxy. Android asks you to approve this before the first connection.</li>
+      <li><strong>Internet:</strong> to reach your proxy.</li>
+      <li><strong>Notifications:</strong> to show the ongoing connection and a Disconnect button.</li>
+      <li><strong>Foreground service:</strong> keeps the connection alive while the app is in the background.</li>
+    </ul>
+
+    <h2>Security</h2>
+    <p>
+      Saved proxy logins are encrypted at rest with a non-exportable Android Keystore key, and the app’s own IP checks
+      use HTTPS. No system is perfectly secure. Because SOCKS5 and HTTP proxies aren’t encrypted, only use proxies you trust.
+    </p>
+
+    <h2>Retention and deletion</h2>
+    <p>
+      Saved proxy details stay on your device until you delete them in the app or uninstall the app, which removes
+      all saved data. Because we keep no copy of your app data on any server, there is nothing for us to delete on
+      our side—other than any support emails or messages you chose to send us, which we’ll delete on request.
+    </p>
+
+    <h2>International transfers</h2>
+    <p>
+      Your traffic goes to the proxy server you choose, which may be in another country. Which laws apply to that
+      server depends on where it is and who runs it, not on us.
+    </p>
+
+    <h2>Your rights</h2>
+    <p>
+      Under South Africa’s Protection of Personal Information Act (POPIA), and similar laws such as the GDPR where
+      they apply, you may ask what personal information we hold about you, and ask us to correct or delete it. The app
+      stores nothing about you on our systems, so the only information we could hold is correspondence you sent us.
+      Email us to make a request. You may also complain to the Information Regulator (South Africa) or your local
+      data-protection authority.
+    </p>
+
+    <h2>Children</h2>
+    <p>Viaduct is not directed to children under 18 (or the age of majority in your region), and we do not knowingly collect information from children.</p>
+
+    <h2>Changes</h2>
+    <p>We’ll post any changes on this page and update the dates above.</p>
+
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:viaductvpn.support@gmail.com">viaductvpn.support@gmail.com</a><br />
+      Telegram: <a href="https://t.me/Noct_Realm">t.me/Noct_Realm</a>
+    </p>
+  </main>
+</body>
+</html>
